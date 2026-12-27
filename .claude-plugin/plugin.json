@@ -1,0 +1,10 @@
+{
+  "name": "research-tools",
+  "version": "1.0.0",
+  "description": "Claude Code agents that test ideas against real competitors and fact-check claims with links",
+  "author": {
+    "name": "ekwal12"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ekwal12/research-tools"
+}

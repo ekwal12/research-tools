@@ -1,6 +1,6 @@
 {
   "name": "research-tools",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Claude Code agents that test ideas against real competitors and fact-check claims with links",
   "author": {
     "name": "ekwal12"
